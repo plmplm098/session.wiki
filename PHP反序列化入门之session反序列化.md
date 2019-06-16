@@ -1,4 +1,4 @@
-原文链接：https://mochazz.github.io/2019/01/29/PHP%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E5%85%A5%E9%97%A8%E4%B9%8Bsession%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96/
+原文地址：https://mochazz.github.io/2019/01/29/PHP%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E5%85%A5%E9%97%A8%E4%B9%8Bsession%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96/
 
 ## PHP的session机制
 
@@ -46,7 +46,7 @@
 
 如果想看上面说的这个存在 **$_SESSION** 数组中的信息，我们需要先将 **session.upload_progress.cleanup** 设置成 **Off** 。
 
-![](https://img-blog.csdnimg.cn/20190612153303437.png)
+![](https://img-blog.csdnimg.cn/20190616130354351.png)
 
 接下来我们通过两个CTF题目来学习 **session** 反序列化问题。
 
